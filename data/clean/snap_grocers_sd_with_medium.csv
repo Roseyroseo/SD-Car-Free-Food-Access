@@ -1,0 +1,550 @@
+record_id,store_name,store_type,medium,access,address,city,zip,authorized,latitude,longitude
+1416477,88 Ranch Marketplace,Super Store,0,public,4131 Oceanside Blvd,Oceanside,92056,9/1/2020,33.2054,-117.2876
+661485,99 Ranch Market 16,Super Store,0,public,7330 Clairemont Mesa Blvd,San Diego,92111,1/9/1996,32.83361,-117.1608
+1260438,99 Ranch Market 39,Super Store,0,public,5950 Balboa Ave,San Diego,92111,9/20/2016,32.82043,-117.177
+1274819,99 Ranch Market 51,Supermarket,0,public,505 Telegraph Canyon Rd,Chula Vista,91910,2/21/2017,32.62863,-117.0412
+1565992,Afghan Food Market,Medium Grocery Store,1,public,435 W Main St,El Cajon,92020,2/2/2024,32.79459,-116.9671
+1210876,Akshar Cash N Carry 1,Large Grocery Store,0,public,9520 Black Mountain Rd,San Diego,92126,10/15/2015,32.89617,-117.1241
+1616983,Al Baraka Halal Market,Medium Grocery Store,1,public,502 E Main St,El Cajon,92020,10/29/2024,32.79525,-116.9562
+1477007,Alattar Famous Spices Market FOODS ST,Medium Grocery Store,1,public,117 E Main St,El Cajon,92020,11/30/2021,32.79459,-116.9618
+791438,Albertson's 3179,Supermarket,0,public,12475 Rancho Bernardo Rd,San Diego,92128,1/27/2016,33.01758,-117.0619
+791916,Albertsons 740,Supermarket,0,public,4150 Oceanside Blvd,Oceanside,92056,6/1/2006,33.20689,-117.2868
+791786,Albertsons 2767,Supermarket,0,public,3925 Mission Ave,Oceanside,92058,6/1/2006,33.2284,-117.3242
+791664,Albertsons 708,Supermarket,0,public,151 Woodland Pkwy,San Marcos,92069,6/1/2006,33.14065,-117.1397
+791923,Albertsons 738,Supermarket,0,public,9560 Winter Gardens Blvd,Lakeside,92040,6/1/2006,32.85146,-116.9312
+791426,Albertsons 2783,Supermarket,0,public,2899 Jamacha Rd,El Cajon,92019,6/1/2006,32.74091,-116.9387
+791793,Albertsons 733,Supermarket,0,public,3450 Marron Rd,Oceanside,92056,6/1/2006,33.17823,-117.2958
+791475,Albertsons 3201,Supermarket,0,public,1301 E Vista Way,Vista,92084,6/1/2006,33.2194,-117.225
+791732,Albertsons 4713,Supermarket,0,public,1509 E Valley Pkwy,Escondido,92027,6/1/2006,33.13311,-117.0613
+791782,Albertsons 707,Supermarket,0,public,7090 Broadway,Lemon Grove,91945,6/1/2006,32.74262,-117.0448
+791680,Albertsons 758,Supermarket,0,public,543 Sweetwater Rd,Spring Valley,91977,6/1/2006,32.70728,-117.0109
+791783,Albertsons 757,Supermarket,0,public,720 3rd Ave,Chula Vista,91910,6/1/2006,32.62692,-117.0743
+791676,Albertsons 2785,Supermarket,0,public,8650 Lake Murray Blvd,San Diego,92119,6/1/2006,32.80115,-117.012
+791437,Albertsons 710,Supermarket,0,public,8920 Fletcher Pkwy,La Mesa,91942,6/1/2006,32.78543,-117.0051
+791629,Albertsons 1705,Supermarket,0,public,1570 W Valley Pkwy,Escondido,92029,6/1/2006,33.10929,-117.1043
+791784,Albertsons 723,Supermarket,0,public,9831 Campo Rd,Spring Valley,91977,6/1/2006,32.7479,-116.9844
+791473,Albertsons 711,Supermarket,0,public,1929 W San Marcos Blvd,San Marcos,92078,6/1/2006,33.13205,-117.2102
+791408,Albertsons 4786,Supermarket,0,public,1133 S Mission Rd,Fallbrook,92028,6/1/2006,33.37191,-117.253
+791498,Albertsons 3797,Supermarket,0,public,1601 S Melrose Dr,Vista,92081,6/1/2006,33.16699,-117.2474
+791495,Albertsons 725,Supermarket,0,public,1459 Main St,Ramona,92065,6/1/2006,33.03801,-116.8759
+798081,Albertsons 745,Supermarket,0,public,655 14th St,San Diego,92101,8/9/2006,32.71208,-117.1519
+836044,Albertsons 704,Supermarket,0,public,2955 Alpine Blvd,Alpine,91901,10/18/2007,32.83453,-116.7508
+842497,Albertsons 750,Supermarket,0,public,1571 San Elijo Rd S,San Marcos,92078,1/11/2008,33.09766,-117.2012
+791448,Albertsons 3202,Supermarket,0,public,1608 Broadway,El Cajon,92021,2/10/2016,32.80772,-116.9208
+1245725,Aldi 79063,Supermarket,0,public,1750 University Dr,Vista,92083,5/1/2016,33.17056,-117.2156
+1263975,ALDI 79094,Supermarket,0,public,40 N 4th Ave,Chula Vista,91910,11/1/2016,32.65165,-117.0885
+1267760,ALDI 79072,Supermarket,0,public,1300 E Valley Pkwy,Escondido,92027,11/28/2016,33.1313,-117.0653
+1306442,Aldi 79096,Supermarket,0,public,1850 Main Ct,Chula Vista,91911,11/20/2017,32.59354,-117.0337
+1306449,Aldi 79073,Supermarket,0,public,1352B W Valley Pkwy,Escondido,92029,11/20/2017,33.1119,-117.1029
+1330770,Aldi 79059,Supermarket,0,public,8788 Navajo Rd,San Diego,92119,8/2/2018,32.80301,-117.0079
+1353476,ALDI 79104,Supermarket,0,public,333 N El Camino Real,Encinitas,92024,2/12/2019,33.0552,-117.2619
+1353478,ALDI 79021,Supermarket,0,public,6755 Mira Mesa Blvd,San Diego,92121,2/12/2019,32.90722,-117.1728
+1385968,ALDI 52,Supermarket,0,public,4251 Oceanside Blvd,Oceanside,92056,11/13/2019,33.20832,-117.2818
+1426926,ALDI 79127,Supermarket,0,public,13440 Poway Rd,Poway,92064,10/20/2020,32.95731,-117.0385
+1468777,ALDI 79095,Supermarket,0,public,215 16th Street,Ramona,92065,8/26/2021,33.03824,-116.8793
+1543895,ALDI 79058,Supermarket,0,public,123 Fletcher Pkwy,El Cajon,92020,4/5/2023,32.80752,-116.9629
+1567929,ALDI 79060,Supermarket,0,public,671 S Rancho Santa Fe Rd,San Marcos,92078,10/24/2023,33.13242,-117.2059
+1617388,ALDI 79083,Supermarket,0,public,9340 Mira Mesa Blvd,San Diego,92126,9/19/2024,32.91831,-117.1233
+1619431,ALDI 79102,Supermarket,0,public,5270 Balboa Ave,San Diego,92117,10/8/2024,32.81979,-117.1829
+1291477,Allied Gardens Grocery Outlet,Super Store,0,public,5185 Waring Rd,San Diego,92120,7/31/2017,32.79214,-117.0812
+1057898,Alrafidain Market,Medium Grocery Store,1,public,1221 Broadway,El Cajon,92021,12/3/2021,32.8073,-116.9394
+1621668,Amazon Fresh MAI8,Super Store,0,public,14837 Pomerado Rd,Poway,92064,10/24/2024,32.98131,-117.0609
+527584,Apollo Market,Medium Grocery Store,1,public,2327 Reo Dr,San Diego,92139,11/2/2022,32.67631,-117.065
+706593,APPLE TREE MARKET,Supermarket,0,public,1556 3rd Ave,Chula Vista,91911,1/19/1993,32.599,-117.0646
+1380260,Apple Tree Market,Supermarket,0,public,1193 Broadway,Chula Vista,91911,10/2/2019,32.60704,-117.08
+1448089,Apple Tree Market,Medium Grocery Store,1,public,4404 University Ave,San Diego,92105,5/14/2021,32.74967,-117.0997
+1632097,Arman Market And Restaurant LLC NA,Medium Grocery Store,1,public,351 W Main St,El Cajon,92020,3/18/2025,32.79458,-116.9656
+992728,Azteca Mexican Market,Medium Grocery Store,1,public,11277 Camino Ruiz,San Diego,92126,3/16/2011,32.92672,-117.1433
+1632753,B&s Caribbean Food Market Multi Services,Medium Grocery Store,1,public,4459 University Ave,San Diego,92105,2/27/2025,32.74939,-117.0984
+830457,Babylon International Market,Large Grocery Store,0,public,524 E Main St,El Cajon,92020,11/1/2007,32.79521,-116.9558
+1620660,"Baja Marketplace, LLC",Supermarket,0,public,2004 Dairy Mart Rd,San Diego,92173,12/5/2024,32.56149,-117.0633
+749288,Balboa International Market,Super Store,0,public,5905 Balboa Ave,San Diego,92111,2/24/2010,32.81887,-117.1777
+1270272,Barons Market,Supermarket,0,public,3231 University Ave,San Diego,92104,1/25/2017,32.74847,-117.1242
+1403755,Barons Market Yes,Super Store,0,public,2015 Birch Rd,Chula Vista,91915,4/27/2020,32.62301,-116.9693
+1635168,Barons Market 10,Super Store,0,public,1347 Tavern Rd,Alpine,91901,3/10/2025,32.83724,-116.7768
+1633103,Barons Market 7,Super Store,0,public,11828 Rancho Bernardo Road,San Diego,92128,3/20/2025,33.02393,-117.0758
+1641563,Barwaaqo Market,Medium Grocery Store,1,public,6179 University Ave,San Diego,92115,4/25/2025,32.75307,-117.0623
+888506,Bel Air Market,Medium Grocery Store,1,public,4473 Logan Ave,San Diego,92113,3/27/2009,32.69677,-117.0984
+884121,Best Nutrition,Large Grocery Store,0,public,155 Jamacha Rd,El Cajon,92019,5/1/2009,32.79429,-116.9355
+1537698,Big Ben Market & Deli,Large Grocery Store,0,public,108 E 8th St,National City,91950,3/22/2023,32.676,-117.1055
+1488920,Bonita Farmers Market,Medium Grocery Store,1,public,5080 Bonita Rd,Bonita,91902,2/22/2022,32.67038,-117.0213
+429739,Bonita Foods,Large Grocery Store,0,public,311 N Main Ave,Fallbrook,92028,2/24/1999,33.38394,-117.2513
+1668268,Broadway Discount Inc,Medium Grocery Store,1,public,1259 Broadway,El Cajon,92021,11/26/2025,32.80729,-116.9377
+878819,Brunos Market Meat And Produce,Supermarket,0,public,2988 Imperial Ave,San Diego,92102,9/23/2024,32.7067,-117.1297
+382086,Camp Pendelton MCB Commissary 1603,Military Commissary,0,military_commissary,20850 Vandegrift Blvd.,Camp Pendleton,92055,1/1/1930,33.31064,-117.3366
+297701,CARDIFF SEASIDE MKT,Super Store,0,public,2087 San Elijo Ave,Cardiff By The Sea,92007,6/26/1985,33.02134,-117.2826
+1432004,Carniceria El Jefe,Medium Grocery Store,1,public,200 W El Norte Pkwy,Escondido,92026,1/11/2021,33.13934,-117.0918
+392379,CARNIVAL SUPERMARKET,Super Store,0,public,3560 Ashford St,San Diego,92111,3/25/2004,32.8085,-117.16
+1251138,Carnival Supermarket 3,Super Store,0,public,870 3rd Ave,Chula Vista,91911,8/16/2016,32.62171,-117.0731
+569603,"CARNIVAL SUPERMARKET, INC.",Super Store,0,public,1750 E 8th St,National City,91950,6/30/2004,32.68086,-117.0889
+1034061,Casita Nutrition 1,Medium Grocery Store,1,public,1825 W Vista Way,Vista,92083,12/15/2011,33.18881,-117.2802
+1241907,Casita Nutrition,Medium Grocery Store,1,public,610 N Redondo Dr,Oceanside,92057,4/21/2016,33.25495,-117.3008
+423298,Chan Dong Oriental Market,Medium Grocery Store,1,public,600 E 8th St # 7-8,National City,91950,8/25/1998,32.67749,-117.1007
+1361599,Cheran Market,Medium Grocery Store,1,public,7968 Broadway,Lemon Grove,91945,5/2/2019,32.74316,-117.027
+1466228,City Heights Grocery Outlet 331,Supermarket,0,public,4360 54th St,San Diego,92115,9/1/2021,32.75649,-117.0803
+1607561,Continent Deli,Medium Grocery Store,1,public,4150 Regents Park Row,La Jolla,92037,8/27/2024,32.87321,-117.2175
+1493342,Costco Business Center 1581,Super Store,0,warehouse_membership,150 S Bent Ave,San Marcos,92078,2/24/2022,33.13766,-117.1839
+923495,Costco Wholesale 0452,Super Store,0,warehouse_membership,12350 Carmel Mountain Rd,San Diego,92128,10/30/2009,32.98757,-117.0782
+923500,Costco Wholesale 0460,Super Store,0,warehouse_membership,895 E H St,Chula Vista,91910,10/30/2009,32.63598,-117.0221
+923503,Costco Wholesale 0469,Super Store,0,warehouse_membership,8125 Fletcher Pkwy,La Mesa,91942,10/30/2009,32.77521,-117.0227
+923514,Costco Wholesale 0483,Super Store,0,warehouse_membership,650 Gateway Center Dr,San Diego,92102,10/30/2009,32.71271,-117.1142
+923476,Costco Wholesale 0401,Super Store,0,warehouse_membership,4605 Morena Blvd,San Diego,92117,10/30/2009,32.82142,-117.226
+923451,Costco Wholesale 0124,Super Store,0,warehouse_membership,1755 Hacienda Dr,Vista,92081,10/30/2009,33.18833,-117.2765
+923481,Costco Wholesale 1080,Super Store,0,warehouse_membership,725 Center Dr,San Marcos,92069,10/30/2009,33.13623,-117.1241
+923501,Costco Wholesale 0462,Super Store,0,warehouse_membership,951 Palomar Airport Rd,Carlsbad,92011,10/30/2009,33.12191,-117.3177
+923553,Costco Wholesale 0775,Super Store,0,warehouse_membership,12155 Tech Center Dr,Poway,92064,10/30/2009,32.93702,-117.0328
+923477,Costco Wholesale 0403,Super Store,0,warehouse_membership,101 Town Center Pkwy,Santee,92071,10/30/2009,32.84219,-116.9878
+923516,Costco Wholesale 0488,Super Store,0,warehouse_membership,2345 Fenton Pkwy,San Diego,92108,10/30/2009,32.78249,-117.1286
+923556,Costco Wholesale 0781,Super Store,0,warehouse_membership,1130 Broadway,Chula Vista,91911,10/30/2009,32.60885,-117.081
+969219,Costco Wholesale 0578,Super Store,0,warehouse_membership,7803 Othello Ave,San Diego,92111,9/2/2010,32.81713,-117.1533
+293971,CREAM OF THE CROP,Large Grocery Store,0,public,2009 S Coast Hwy,Oceanside,92054,6/10/1998,33.17139,-117.3593
+1105550,Desert Pantry,Medium Grocery Store,1,public,587 Palm Canyon Dr,Borrego Springs,92004,3/2/2023,33.25646,-116.3805
+1521190,Discount Grocery 1,Medium Grocery Store,1,public,4879 University Ave,San Diego,92105,10/21/2022,32.74925,-117.0892
+302107,Don John Market,Medium Grocery Store,1,public,431 N Highland Ave,National City,91950,2/6/2003,32.68878,-117.1021
+1610370,Dons Market,Large Grocery Store,0,public,30250 Highway 78,Santa Ysabel,92070,9/4/2024,33.10911,-116.6744
+1675780,Dons Market,Supermarket,0,public,30250 Highway 78,Santa Ysabel,92070,12/10/2025,33.10916,-116.6743
+1348450,"Easy Moon, Inc. 2",Medium Grocery Store,1,public,2901 National Ave,San Diego,92113,2/21/2019,32.69592,-117.1315
+1360507,"Easy Moon, Inc.",Medium Grocery Store,1,public,4129 University Ave,San Diego,92105,4/22/2019,32.74965,-117.1061
+1268084,Eddies Market,Large Grocery Store,0,public,415 N Santa Fe Ave,Vista,92084,1/27/2022,33.20518,-117.2449
+349043,EGG MARKET & LIQUOR,Medium Grocery Store,1,public,2202 S Santa Fe Ave,Vista,92084,10/10/1997,33.17053,-117.2069
+997227,El Cajon Nutrition Center,Medium Grocery Store,1,public,323 Van Houten Ave,El Cajon,92020,5/17/2011,32.79237,-116.966
+1240560,El Mercado Market,Medium Grocery Store,1,public,505 W San Marcos Blvd,San Marcos,92069,5/22/2025,33.13784,-117.1732
+1194126,El Paisano La Familia,Medium Grocery Store,1,public,3820 University Ave,San Diego,92105,4/24/2015,32.75016,-117.1115
+268257,EL PICADOR FOODS,Large Grocery Store,0,public,3702 Del Sol Blvd,San Diego,92154,10/5/1995,32.57331,-117.0555
+965469,El Super 25,Supermarket,0,public,3007 Highland Ave,National City,91950,8/18/2010,32.65802,-117.0909
+1070175,El Super 45,Supermarket,0,public,1527 Mission Ave,Oceanside,92058,8/28/2012,33.20059,-117.3672
+1168808,El Super 51,Supermarket,0,public,4421 University Ave,San Diego,92105,9/29/2014,32.74958,-117.0993
+1329967,El Super 29,Supermarket,0,public,151 W Lincoln Ave,Escondido,92026,7/24/2018,33.13342,-117.0876
+1586466,El Super 64,Supermarket,0,public,350 W. San Ysidro Blvd.,San Ysidro,92173,2/15/2024,32.55469,-117.0514
+326888,EL TORITO MARKET,Medium Grocery Store,1,public,422 San Diego St,Oceanside,92058,9/29/2003,33.20326,-117.3701
+320943,El Torito Market,Medium Grocery Store,1,public,3163 Roosevelt St,Carlsbad,92008,1/27/2016,33.15842,-117.3463
+1245207,El Toro Market,Large Grocery Store,0,public,337 N Main Ave,Fallbrook,92028,7/8/2016,33.3843,-117.2513
+1277465,El Vecino Market,Medium Grocery Store,1,public,995 Postal Way,Vista,92085,1/19/2022,33.19137,-117.2305
+1554299,Encanto Farms Market,Medium Grocery Store,1,public,623 69th St,San Diego,92114,8/22/2023,32.71165,-117.0489
+1583647,Encinitas Grocery Outlet 552,Supermarket,0,public,145 S El Camino Real,Encinitas,92024,2/7/2024,33.04443,-117.2587
+950900,Esperanzas Tortilleria,Medium Grocery Store,1,public,750 Rock Springs Rd,Escondido,92025,8/19/2010,33.1255,-117.0969
+1521297,European Food Market,Medium Grocery Store,1,public,12222 Poway Rd,Poway,92064,10/20/2022,32.95181,-117.0668
+1625558,European Food Market,Medium Grocery Store,1,public,4171 Oceanside Blvd,Oceanside,92056,12/19/2024,33.2061,-117.2857
+512945,Fairmount Super Mercado,Large Grocery Store,0,public,3086 Fairmount Ave,San Diego,92105,8/13/1985,32.73857,-117.1013
+1287373,Fallbrook Grocery Outlet,Supermarket,0,public,1101 S Main Ave,Fallbrook,92028,6/5/2017,33.37206,-117.2514
+1292659,Farm Fresh Market,Large Grocery Store,0,public,1879 Palm Ave,San Diego,92154,11/27/2017,32.58367,-117.0932
+1588851,Five Mart 1,Medium Grocery Store,1,public,397 N 2nd St,El Cajon,92021,4/15/2024,32.79928,-116.9356
+1040021,Five Star Market,Supermarket,0,public,553 W 9th Ave,Escondido,92025,7/11/2012,33.11118,-117.0829
+1240096,Five Star Markets,Medium Grocery Store,1,public,650 Douglas Dr,Oceanside,92058,4/5/2016,33.2447,-117.3225
+531156,FOOD 4 LESS 333,Super Store,0,public,7730 Hazard Center Dr,San Diego,92108,11/17/1994,32.77232,-117.1557
+237412,FOOD 4 LESS 349,Super Store,0,public,9430 Cuyamaca St,Santee,92071,1/3/1995,32.84861,-116.9835
+296241,FOOD 4 LESS 374,Super Store,0,public,5975 University Ave,San Diego,92115,1/5/1995,32.75167,-117.0678
+302854,FOOD 4 LESS 347,Super Store,0,public,4995 Shawline St,San Diego,92111,1/19/1995,32.83083,-117.1638
+683959,FOOD 4 LESS 346,Super Store,0,public,1320 E 30th St,National City,91950,4/6/1995,32.66059,-117.086
+499518,FOOD 4 LESS 345,Super Store,0,public,644 N Broadway,Escondido,92025,6/22/1995,33.12816,-117.0843
+342753,FOOD 4 LESS  318,Super Store,0,public,7420 Broadway,Lemon Grove,91945,3/11/1996,32.7429,-117.0378
+534686,FOOD 4 LESS 300,Super Store,0,public,500 Hacienda Dr,Vista,92083,3/21/1996,33.19352,-117.2509
+699301,FOOD 4 LESS 394,Super Store,0,public,444 Broadway,El Cajon,92021,9/14/1997,32.80771,-116.9576
+589414,FOOD 4 LESS 763,Super Store,0,public,312 Euclid Ave,San Diego,92114,1/11/2001,32.70848,-117.0852
+684526,FOOD 4 LESS  780,Super Store,0,public,660 Palomar St,Chula Vista,91911,7/25/2001,32.60368,-117.0838
+410963,Food Bowl Market,Supermarket,0,public,3035 Cedar St,San Diego,92102,11/15/1988,32.72231,-117.129
+1449986,Food Farm Market,Medium Grocery Store,1,public,13307 Highway 8 Business,El Cajon,92021,5/14/2021,32.83258,-116.9048
+1158071,Frazier Farms Market,Super Store,0,public,1820 Oceanside Blvd,Oceanside,92054,8/19/2014,33.19252,-117.3584
+1417869,Frazier Farms Market 3,Super Store,0,public,8401 Fletcher Pkwy,La Mesa,91942,9/8/2020,32.77833,-117.0165
+352985,Frazier Farms Natural Grocery,Super Store,0,public,225 Vista Village Dr,Vista,92083,1/1/1930,33.1975,-117.2459
+1053472,Fresh Garden Market,Large Grocery Store,0,public,4291 Market St,San Diego,92102,4/10/2012,32.71144,-117.1027
+1611038,Fresh Garden Market 2 2,Medium Grocery Store,1,public,2540 E 18th St,National City,91950,10/7/2024,32.67432,-117.0771
+1179047,G T M Discount General Stores,Super Store,0,public,8967 Carlton Hills Blvd,Santee,92071,12/10/2014,32.84062,-116.9955
+895371,Garden Farms Market,Supermarket,0,public,370 E St,Chula Vista,91910,9/15/2009,32.64397,-117.084
+912587,Garden Farms Market 2,Supermarket,0,public,12580 Lakeshore Dr,Lakeside,92040,9/29/2009,32.86062,-116.9202
+1378484,Garden Pick Market 1 1,Supermarket,0,public,1131 E Washington Ave,Escondido,92025,9/12/2019,33.13246,-117.069
+1230719,Gelson's Markets 27,Supermarket,0,public,2707 Via de la Valle,Del Mar,92014,1/8/2016,32.98054,-117.2495
+1235584,Gelson's Markets 26,Supermarket,0,public,7660 El Camino Real,Carlsbad,92009,2/1/2016,33.08702,-117.2688
+1237922,Gelsons Market 30,Supermarket,0,public,730 Turquoise St,San Diego,92109,2/20/2016,32.8085,-117.2602
+1509748,Good Old Days Spices,Super Store,0,public,261 E Main St,El Cajon,92020,7/25/2022,32.79467,-116.9593
+1466636,Gosen Produce,Medium Grocery Store,1,public,1605 E 4th St,National City,91950,9/14/2021,32.68431,-117.0916
+1484717,Grocery Outlet 256,Supermarket,0,public,350 N 2nd St,El Cajon,92021,1/24/2022,32.79912,-116.9366
+1625443,Grocery Outlet Escondido 246 246,Supermarket,0,public,1516 E Valley Pkwy,Escondido,92027,12/2/2024,33.13382,-117.0614
+1548396,Grocery Outlet Oceanside-Mission 483,Super Store,0,public,1527 Mission Ave,Oceanside,92057,5/23/2023,33.20059,-117.3672
+1500738,Grocery Outlet Of Casa De Oro 232,Supermarket,0,public,9805 Campo Rd,Spring Valley,91977,4/20/2022,32.74707,-116.9864
+1524363,Grocery Outlet Of Chula Vista 263,Super Store,0,public,1340 3rd Ave,Chula Vista,91911,11/21/2022,32.60504,-117.0667
+1402811,Grocery Outlet Of East Village 089,Super Store,0,public,1002 Market St,San Diego,92101,4/16/2020,32.71196,-117.1551
+1526845,Grocery Outlet Of Lakeside 517,Supermarket,0,public,9720 Winter Gardens Blvd,Lakeside,92040,12/13/2022,32.8545,-116.9312
+1465543,Grocery Outlet Of Mira Mesa 322,Super Store,0,public,8145 Mira Mesa Blvd,San Diego,92126,8/13/2021,32.91107,-117.1481
+1353630,Grocery Outlet Of National City 145,Super Store,0,public,3446 Highland Ave,National City,91950,3/7/2019,32.6529,-117.0891
+1406003,Grocery Outlet Of Oceanside 144,Super Store,0,public,3508 College Blvd,Oceanside,92056,5/28/2020,33.18042,-117.2957
+1491561,Grocery Outlet Of Point Loma 060,Super Store,0,public,3948 W Point Loma Blvd,San Diego,92110,2/11/2022,32.75459,-117.2214
+1633189,Grocery Outlet Of Poway Ca 241,Supermarket,0,public,13345 Poway Rd,Poway,92064,2/6/2025,32.95523,-117.0422
+1492147,Grocery Outlet Of San Ysidro 356,Supermarket,0,public,444 E San Ysidro Blvd,San Ysidro,92173,3/3/2022,32.54965,-117.0369
+1546609,Grocery Outlet Of Santee 272,Supermarket,0,public,9759 Mission Gorge Rd,Santee,92071,5/5/2023,32.83748,-116.9845
+1022952,H & L Super Market,Medium Grocery Store,1,public,4644 El Cajon Blvd,San Diego,92115,10/6/2011,32.75575,-117.0946
+1326023,"H Mart Balboa, Llc",Super Store,0,public,7725 Balboa Ave,San Diego,92111,8/7/2018,32.82165,-117.1582
+1080390,H Mart San Diego Llc,Super Store,0,public,9440 Mira Mesa Blvd,San Diego,92126,6/15/2018,32.91883,-117.1224
+1452348,Hank's Farmer Market,Supermarket,0,public,420 S Meadowbrook Dr,San Diego,92114,6/10/2021,32.69821,-117.0274
+1169882,Harvest International Market,Super Store,0,public,733 E Main St,El Cajon,92020,10/14/2014,32.79493,-116.9527
+1561710,Harvest Ranch Market #1,Large Grocery Store,0,public,759 Jamacha Rd,El Cajon,92019,10/18/2023,32.78608,-116.9271
+792627,Hilltop Market,Medium Grocery Store,1,public,1500 Hilltop Dr,Chula Vista,91911,6/30/2006,32.59977,-117.0516
+421044,HOA HING MARKET,Medium Grocery Store,1,public,4149 University Ave,San Diego,92105,1/2/1985,32.74908,-117.1062
+263124,Imperial Beach Commissary 1616,Military Commissary,0,military_commissary,1500 13th St,Imperial Beach,91932,9/17/1986,32.56909,-117.1056
+1287173,Imperial Beach Grocery Outlet 288,Supermarket,0,public,881 Palm Ave,Imperial Beach,91932,5/30/2017,32.58384,-117.1145
+952450,Imperial Food Supermarket,Medium Grocery Store,1,public,6503 Imperial Ave,San Diego,92114,6/4/2010,32.71055,-117.0578
+1328684,Island Pacific Supermarket,Super Store,0,public,2720 E Plaza Blvd,National City,91950,7/18/2018,32.68064,-117.0775
+1204090,Jack's Grocery,Medium Grocery Store,1,public,2117 Main St,Julian,92036,7/19/2015,33.07806,-116.602
+950877,Je Exports,Large Grocery Store,0,public,1680 Hilltop Dr,Chula Vista,91911,4/28/2025,32.59568,-117.0521
+1286758,Jensen's Foods Point Loma,Super Store,0,public,955 Catalina Blvd,San Diego,92106,5/24/2017,32.72224,-117.2456
+776230,JIMBO'S NATURAL FAMILY INC,Super Store,0,public,1633 S Centre City Pkwy,Escondido,92025,1/20/2006,33.10419,-117.0764
+843211,Jimbos Natural Family Inc,Super Store,0,public,10511 4S Commons Dr,San Diego,92127,2/5/2008,33.01901,-117.1137
+843213,Jimbos Natural Family Inc,Super Store,0,public,1923 Calle Barcelona,Carlsbad,92009,2/5/2008,33.07177,-117.2674
+843209,Jimbos Naturally,Super Store,0,public,12841 El Camino Real,San Diego,92130,2/5/2008,32.95086,-117.2346
+309859,JULIAN MARKET & DELI,Medium Grocery Store,1,public,2202 MAIN STREET,Julian,92036,5/19/1998,33.07874,-116.6026
+1498614,K & S Halal Market Neighborhood Grocery Store,Medium Grocery Store,1,public,4973 University Ave,San Diego,92105,5/31/2022,32.7492,-117.0873
+1502815,Kabul Green Market 1,Large Grocery Store,0,public,375 N 2nd St,El Cajon,92021,6/23/2022,32.799,-116.9356
+539085,Kaelins Market,Supermarket,0,public,1435 E Main St,El Cajon,92021,6/2/1998,32.80099,-116.9297
+466539,KEILS FOOD STORES,Super Store,0,public,7403 Jackson Dr,San Diego,92119,7/7/2004,32.80342,-117.0443
+1652260,King Price Market,Medium Grocery Store,1,public,575 E Main St,El Cajon,92020,9/23/2025,32.79465,-116.9551
+1665687,Kiskeya Market 1,Medium Grocery Store,1,public,4938 El Cajon Blvd,San Diego,92115,9/9/2025,32.75679,-117.0882
+1489669,Krisp,Supermarket,0,public,4976 Newport Ave,San Diego,92107,4/26/2022,32.74677,-117.2504
+1139798,Krisp Foods Gh,Large Grocery Store,0,public,2511 C St,San Diego,92102,5/7/2024,32.71657,-117.1399
+761059,KRIST LIQUOR MARKET,Medium Grocery Store,1,public,7152 Linda Vista Rd,San Diego,92111,2/13/2017,32.78957,-117.1683
+1370985,La Bodega Market,Super Store,0,public,110 E Olive Dr,San Ysidro,92173,8/15/2019,32.55307,-117.0428
+1320301,La Bodeguita,Supermarket,0,public,4174 Beyer Blvd,San Ysidro,92173,6/5/2018,32.55832,-117.0448
+1239471,La Favorita Market,Medium Grocery Store,1,public,1450 N Santa Fe Ave,Vista,92083,5/18/2016,33.22016,-117.2449
+1370187,La Favorita Market 6,Large Grocery Store,0,public,245 W El Norte Pkwy,Escondido,92026,8/1/2019,33.1394,-117.0928
+1574467,La Favorita Market,Medium Grocery Store,1,public,1021 N Santa Fe Ave,Vista,92084,1/19/2024,33.21327,-117.2445
+1399594,La Mexicana Market,Medium Grocery Store,1,public,440 N Santa Fe Ave,Vista,92083,12/19/2025,33.2055,-117.2451
+816399,La Nueva Michoacana Meat Market & Produce,Large Grocery Store,0,public,3793 National Ave,San Diego,92113,4/6/2007,32.696,-117.1128
+585873,La Palapa Market II,Medium Grocery Store,1,public,2365 Reo Dr,San Diego,92139,11/16/2000,32.67578,-117.0644
+527625,LA PERLA TAPATIA,Medium Grocery Store,1,public,1910 Mission Ave,Oceanside,92058,7/2/2009,33.20375,-117.3654
+943433,LA PERLA TAPATIA REDONDO,Medium Grocery Store,1,public,625 N Redondo Dr,Oceanside,92057,3/25/2010,33.25488,-117.3002
+502875,LA POSTA MARKET,Medium Grocery Store,1,public,2796 K St,San Diego,92102,9/15/1998,32.70849,-117.134
+555191,LA PRESA MARKET,Medium Grocery Store,1,public,9307 Jamacha Blvd,Spring Valley,91977,8/3/1999,32.70787,-116.9996
+1114524,La Sorpresa Barata,Medium Grocery Store,1,public,850 E Valley Pkwy,Escondido,92025,10/18/2024,33.12849,-117.0715
+928332,La Tiendita,Medium Grocery Store,1,public,3851 Clairemont Mesa Blvd,San Diego,92117,7/24/2014,32.82767,-117.2053
+746203,Latinos Meat Market 1,Medium Grocery Store,1,public,525 W Grand Ave,Escondido,92025,5/12/2005,33.11866,-117.0874
+1261493,Lazy Acres 25,Super Store,0,public,150 Encinitas Blvd,Encinitas,92024,9/21/2016,33.04863,-117.2895
+1293306,Lazy Acres Natural Market 27,Super Store,0,public,422 W Washington St,San Diego,92103,8/10/2017,32.74995,-117.1676
+1163835,Leon Produce,Medium Grocery Store,1,public,3004 Madison Ave,San Diego,92116,9/4/2014,32.76105,-117.13
+817090,Lews Market,Medium Grocery Store,1,public,3302 Imperial Ave,San Diego,92102,8/11/2023,32.70679,-117.1224
+1081706,Litas Fish Market & Oriental,Medium Grocery Store,1,public,3864 Mission Ave,Oceanside,92058,11/20/2012,33.22692,-117.3289
+1019600,Little Kids Nutrition,Medium Grocery Store,1,public,1021 N Santa Fe Ave,Vista,92084,11/23/2011,33.2132,-117.2448
+1243780,Little Kids Nutrition & Fish Market,Medium Grocery Store,1,public,1078 E Vista Way,Vista,92084,5/9/2016,33.21426,-117.2283
+779369,Liva Distributors,Super Store,0,public,3173 Iris Ave,San Ysidro,92173,3/20/2006,32.56907,-117.0643
+947494,"Liva Distributors Dos, Inc",Supermarket,0,public,8450 Jamacha Rd,San Diego,92114,6/22/2011,32.71745,-117.0265
+1233047,Live Oaks Springs Market 1,Medium Grocery Store,1,public,37820 Old Highway 80,Boulevard,91905,3/2/2016,32.68632,-116.3357
+1516720,Lucky Seafood Supermarket,Super Store,0,public,9326 Mira Mesa Blvd,San Diego,92126,10/11/2022,32.91901,-117.1243
+1457164,Major Market,Super Store,0,public,1855 S Centre City Pkwy,Escondido,92025,6/11/2021,33.10069,-117.0739
+1457192,Major Market 2,Super Store,0,public,845 S Main Ave,Fallbrook,92028,6/17/2021,33.37533,-117.2529
+1613282,Major Marketplace 4,Supermarket,0,public,5256 S Mission Rd,Bonsall,92003,8/28/2024,33.29618,-117.2224
+701352,Manila Seafood Oriental Market,Supermarket,0,public,2220 E Plaza Blvd,National City,91950,6/20/1989,32.67817,-117.0827
+1434699,Manolo Farmer's Market #8,Supermarket,0,public,646 E St,Chula Vista,91910,1/5/2021,32.64052,-117.0961
+1089662,Manolo Farmers Market,Super Store,0,public,1860 Coronado Ave,San Diego,92154,3/13/2013,32.57653,-117.0932
+1434531,Manolo Farmers Market #3,Supermarket,0,public,5075 Federal Blvd,San Diego,92102,1/5/2021,32.72071,-117.0854
+1434541,Manolo Farmers Market #4,Super Store,0,public,1099 E Main St,El Cajon,92021,1/19/2021,32.79488,-116.9447
+1374082,Manolo Farmers Market 2,Super Store,0,public,303 Highland Ave,National City,91950,8/19/2019,32.68233,-117.1003
+1541154,Marukai San Diego1,Super Store,0,public,8151 Balboa Ave,San Diego,92111,3/12/2024,32.82146,-117.1478
+1541156,Marukai San Diego2,Supermarket,0,public,8125 Balboa Ave,San Diego,92111,2/15/2024,32.82119,-117.148
+1140543,Mex Mart,Medium Grocery Store,1,public,1740 S 43rd St,San Diego,92113,5/27/2014,32.6881,-117.1025
+1547545,Mi Angel,Medium Grocery Store,1,public,1039 Broadway,El Cajon,92021,7/31/2023,32.80764,-116.9456
+1253624,Mid East Market,Medium Grocery Store,1,public,4595 El Cajon Blvd,San Diego,92115,4/28/2021,32.75554,-117.0957
+1353153,Midway Mini Market,Large Grocery Store,0,public,758 N Midway Dr,Escondido,92027,3/14/2019,33.1438,-117.0557
+390742,MINH HUONG SUPERMARKET,Supermarket,0,public,4029 Euclid Ave,San Diego,92105,3/15/1994,32.75016,-117.0922
+247953,"MINNEHAHA FOOD MARKET, INC.",Medium Grocery Store,1,public,4990 University Ave,San Diego,92105,5/23/2014,32.74948,-117.0873
+1026046,Miramar Cash & Carry,Super Store,0,public,9262 Miramar Rd,San Diego,92126,11/10/2011,32.89374,-117.1276
+602633,Miramar MCAS Commissary 1622,Military Commissary,0,military_commissary,2661 Moore Ave,San Diego,92145,1/1/1930,32.88831,-117.1265
+1599003,Mission Gorge Farmers Market,Medium Grocery Store,1,public,10407 Friars Rd,San Diego,92120,7/25/2024,32.79043,-117.0994
+1498566,Mission West Market,Large Grocery Store,0,public,478 W Mission Rd,San Marcos,92069,5/6/2022,33.14485,-117.1713
+1119856,Mother & Baby Nutrition,Medium Grocery Store,1,public,560 N 2nd St,El Cajon,92021,11/25/2013,32.80143,-116.9359
+1550821,Mother Earth Nutrition,Medium Grocery Store,1,public,1655 Broadway,Chula Vista,91911,5/31/2023,32.59764,-117.0758
+916075,Mother's Nutritional Center 0201,Supermarket,0,public,924 Highland Ave,National City,91950,9/15/2009,32.67731,-117.0985
+972719,Mother's Nutritional Center 218,Supermarket,0,public,4502 University Ave,San Diego,92105,9/25/2010,32.74964,-117.0974
+999737,Mother's Nutritional Center 0225,Supermarket,0,public,1793 National Ave,San Diego,92113,4/6/2011,32.70176,-117.147
+916074,Mother's Nutritional Center 0200,Supermarket,0,public,220 Euclid Ave,San Diego,92114,9/26/2013,32.70633,-117.0851
+1528461,Mother's Nutritional Center 246,Supermarket,0,public,542 Broadway,Chula Vista,91910,12/6/2022,32.62919,-117.0897
+1611463,Mother's Nutritional Center MNC 247,Supermarket,0,public,1107 E Valley Pkwy,Escondido,92025,8/6/2024,33.12983,-117.0683
+509940,Mountain Market,Medium Grocery Store,1,public,28914 Old Highway 80,Pine Valley,91962,2/26/2003,32.82093,-116.5273
+1003700,Muang Lao Market,Medium Grocery Store,1,public,110 47th St,San Diego,92102,8/23/2011,32.70461,-117.0937
+285837,MURPHY'S MARKET,Super Store,0,public,3596 Fairmount Ave,San Diego,92105,7/23/1996,32.74379,-117.101
+1529288,My Market No,Medium Grocery Store,1,public,4111 Home Ave,San Diego,92105,2/23/2023,32.72301,-117.1068
+1267202,Namaste Plaza,Large Grocery Store,0,public,9160 Mira Mesa Blvd,San Diego,92126,12/9/2016,32.9172,-117.1275
+727620,North Island NAS Commissary 1624,Military Commissary,0,military_commissary,2017 Colorado Street,San Diego,92135,1/1/1930,32.70105,-117.1862
+969777,North Park Produce 1,Super Store,0,public,432 E Chase Ave,El Cajon,92020,9/9/2010,32.78073,-116.9565
+1066284,North Park Produce,Super Store,0,public,12342 Poway Rd,Poway,92064,9/28/2012,32.95273,-117.0645
+1350490,North Park Produce,Supermarket,0,public,1952 Hacienda Dr,Vista,92081,3/1/2019,33.18562,-117.2835
+787026,Northgate Gonzalez Markets #21,Super Store,0,public,1410 S 43rd St,San Diego,92113,5/8/2006,32.69126,-117.1025
+846122,Northgate Market 26,Super Store,0,public,2909 Coronado Ave,San Diego,92154,3/1/2008,32.57644,-117.0701
+846124,Northgate Market 28,Super Store,0,public,606 N Escondido Blvd,Escondido,92025,3/1/2008,33.12707,-117.087
+846125,Northgate Market 29,Super Store,0,public,1150 E Vista Way,Vista,92084,3/1/2008,33.21642,-117.2271
+846123,Northgate Market 27,Super Store,0,public,1058 3rd Ave,Chula Vista,91911,3/1/2008,32.61455,-117.0695
+846126,Northgate Market 30,Super Store,0,public,1346 S Mission Rd,Fallbrook,92028,3/1/2008,33.36825,-117.2506
+1016544,Northgate Market 36,Super Store,0,public,5403 University Ave,San Diego,92105,8/26/2011,32.74717,-117.0786
+1080667,Northgate Market 31,Super Store,0,public,1950 Main St,San Diego,92113,12/1/2012,32.69874,-117.1453
+665303,NOVILLOS MEAT MARKET,Large Grocery Store,0,public,620 N Redondo Dr,Oceanside,92057,6/18/2003,33.25495,-117.3007
+676930,Ocean Beach Peoples Food,Super Store,0,public,4765 Voltaire St,San Diego,92107,1/1/1930,32.74935,-117.2428
+1236283,Ol Rodeo's,Medium Grocery Store,1,public,927 Broadway,El Cajon,92021,3/28/2022,32.80767,-116.9502
+303927,"OTAY FARMS, INC.",Super Store,0,public,1716 Broadway,Chula Vista,91911,8/25/1998,32.59433,-117.075
+1231980,Paradise Valley Produce Market,Medium Grocery Store,1,public,8423 Paradise Valley Rd,Spring Valley,91977,1/25/2016,32.69754,-117.018
+665099,Pavilions 2119,Supermarket,0,public,3850 Valley Centre Dr,San Diego,92130,11/20/1996,32.93778,-117.2316
+1329087,Pepe's Produce,Medium Grocery Store,1,public,907 Main St,Ramona,92065,9/28/2018,33.04275,-116.8673
+668020,Primo Food Market,Supermarket,0,public,1535 W Vista Way,Vista,92083,4/22/1998,33.19102,-117.2739
+1577388,Primo Foods East 1,Medium Grocery Store,1,public,868 E Vista Way,Vista,92084,1/19/2024,33.21093,-117.2336
+1497118,Primo Market,Supermarket,0,public,606 Morse St,Oceanside,92054,4/20/2022,33.17921,-117.364
+540558,RALPH'S GROCERY 19,Super Store,0,public,11875 Carmel Mountain Rd,San Diego,92128,11/7/1989,32.98095,-117.0756
+455398,RALPH'S GROCERY 90,Super Store,0,public,2417 E Valley Pkwy,Escondido,92027,9/11/1990,33.14146,-117.0432
+263903,RALPH'S GROCERY  123,Super Store,0,public,101 G St,San Diego,92101,11/20/1996,32.71253,-117.1635
+674284,RALPHS  75,Super Store,0,public,780 Otay Lakes Rd,Chula Vista,91910,2/28/1989,32.64563,-117.0008
+368177,RALPHS  683,Super Store,0,public,306 S Twin Oaks Valley Rd,San Marcos,92078,10/15/2001,33.1302,-117.1667
+524864,RALPHS  235,Super Store,0,public,659 E Palomar St,Chula Vista,91911,11/5/2001,32.61437,-117.0252
+739026,Ralphs 54,Super Store,0,public,101 Old Grove Rd,Oceanside,92057,12/23/2004,33.23009,-117.3067
+1096471,Ralphs 212,Super Store,0,public,1666 Rosecrans St,San Diego,92106,3/21/2013,32.72812,-117.2263
+611150,Ralphs Fresh Fare 167,Super Store,0,public,3455 Del Mar Heights Rd,San Diego,92130,12/16/1988,32.95287,-117.2317
+591665,Ralphs Fresh Fare 175,Super Store,0,public,7140 AVENIDA ENCINAS,Carlsbad,92011,1/27/1989,33.10019,-117.3119
+682117,Ralphs Fresh Fare 51,Super Store,0,public,1020 UNIVERSITY AVE,San Diego,92103,12/5/1989,32.74957,-117.1546
+322960,Ralphs Fresh Fare 108,Super Store,0,public,8657 Villa la Jolla Dr,La Jolla,92037,4/18/1996,32.86663,-117.2333
+806719,Ralphs Fresh Fare 105,Super Store,0,public,10525 4S Commons Dr,San Diego,92127,11/15/2006,33.01955,-117.1123
+593307,RALPHS GROCERY 168,Super Store,0,public,125 N El Camino Real,Encinitas,92024,1/1/1930,33.04819,-117.2574
+666330,RALPHS GROCERY 201,Super Store,0,public,3345 Sports Arena Blvd,San Diego,92110,11/15/1983,32.75306,-117.209
+294218,RALPHS GROCERY 159,Super Store,0,public,3011 Alta View Dr,San Diego,92139,9/12/1988,32.67602,-117.0388
+723031,RALPHS GROCERY 57,Super Store,0,public,2652 Jamacha Rd,El Cajon,92019,6/29/1989,32.74381,-116.9323
+639017,RALPHS GROCERY  77,Super Store,0,public,5680 Mission Center Rd,San Diego,92108,9/12/1989,32.77615,-117.1542
+536555,RALPHS GROCERY 207,Super Store,0,public,4315 Mission Blvd,San Diego,92109,8/31/1995,32.79428,-117.2541
+294730,RALPHS GROCERY  220,Super Store,0,public,6670 Montezuma Rd,San Diego,92115,2/28/1997,32.76868,-117.0545
+447572,Ramona Farms Market,Medium Grocery Store,1,public,838 Main St,Ramona,92065,5/13/2008,33.04335,-116.8661
+1428465,Ranch Farmers Market,Medium Grocery Store,1,public,2754 Alpine Blvd,Alpine,91901,11/20/2020,32.83534,-116.7543
+702722,RED BIRD MARKET,Medium Grocery Store,1,public,2035 Highland Ave,National City,91950,4/13/2004,32.66708,-117.0944
+1570625,Rice Pantry,Medium Grocery Store,1,public,205 W Mission Ave,Escondido,92025,11/27/2023,33.12918,-117.0875
+429140,RODEO'S MEAT MARKET,Super Store,0,public,356 Vista Village Dr,Vista,92083,6/19/1990,33.20055,-117.2468
+824109,Rodeos Meat Market,Large Grocery Store,0,public,3858 Mission Ave,Oceanside,92058,6/22/2007,33.22659,-117.3297
+1661889,Safa International Market,Large Grocery Store,0,public,12788 Rancho Penasquitos Blvd,San Diego,92129,8/20/2025,32.94945,-117.1078
+1460005,Sakata Market,Medium Grocery Store,1,public,6197 University Ave,San Diego,92115,9/21/2021,32.75307,-117.0623
+1431080,Salsa Market,Medium Grocery Store,1,public,1100 N Santa Fe Ave,Vista,92083,12/15/2020,33.21453,-117.245
+879075,Sam's Club 6235,Super Store,0,warehouse_membership,6336 College Grove Way,San Diego,92115,1/14/2009,32.73952,-117.0559
+1251911,Sams International Market,Large Grocery Store,0,public,665 E Main St,El Cajon,92020,7/20/2016,32.79492,-116.9549
+1328249,San Diego Food Market,Medium Grocery Store,1,public,1154 E Main St,El Cajon,92021,8/17/2018,32.79521,-116.9425
+1610742,San Diego Halal Meat Llc,Medium Grocery Store,1,public,120 S Mollison Ave,El Cajon,92020,9/3/2024,32.7944,-116.9512
+471129,San Diego NB Commissary 1627,Military Commissary,0,military_commissary,2525 Callagan Hwy,San Diego,92136,1/1/1930,32.69087,-117.1263
+1257529,San Marcos,Supermarket,0,public,125 S Rancho Santa Fe Rd,San Marcos,92078,8/30/2016,33.14804,-117.1992
+1273401,San Marcos Market,Large Grocery Store,0,public,228 W Mission Rd,San Marcos,92069,3/16/2017,33.14347,-117.1658
+1309278,San Marcos Market,Large Grocery Store,0,public,261 Autumn Dr,San Marcos,92069,1/16/2018,33.14264,-117.1683
+1489588,San Marcos Market,Medium Grocery Store,1,public,500 S Rancho Santa Fe Rd,San Marcos,92078,3/16/2022,33.13706,-117.2057
+1373376,San Marcos Market 4,Medium Grocery Store,1,public,932 Vista Village Dr,Vista,92084,8/27/2019,33.20424,-117.2389
+318887,San Onofre Commissary 1628,Military Commissary,0,military_commissary,51094 BasilOne Rd,Camp Pendleton,92055,1/1/1930,33.38567,-117.5778
+997085,San Ysidro Nutrition,Medium Grocery Store,1,public,416 W San Ysidro Blvd,San Ysidro,92173,3/31/2011,32.5549,-117.0524
+1566970,Santa Fe Mercado,Medium Grocery Store,1,public,2514 Main St,Chula Vista,91911,11/3/2023,32.59517,-117.0795
+1229954,Sawaya Brother Jr Market,Medium Grocery Store,1,public,183 Broadway,Chula Vista,91910,1/6/2016,32.64211,-117.0938
+1540507,Sawaya Brothers Jr Market #2,Medium Grocery Store,1,public,98 Broadway,Chula Vista,91910,3/24/2023,32.64489,-117.0955
+1119336,Sawaya Brothers Market,Super Store,0,public,425 S 30th St,San Diego,92113,1/6/2014,32.70149,-117.1295
+562697,Seafood City Supermarket,Supermarket,0,public,1420 E Plaza Blvd,National City,91950,6/19/1998,32.67675,-117.0917
+369681,Seafood City Supermarket,Supermarket,0,public,8955 Mira Mesa Blvd,San Diego,92126,3/13/2001,32.91413,-117.1324
+980471,Seafood City Supermarket,Supermarket,0,public,285 E Orange Ave,Chula Vista,91911,12/22/2010,32.60435,-117.0396
+1181376,"Selecta International Grocers, Inc.",Large Grocery Store,0,public,1415 3rd Ave,Chula Vista,91911,4/13/2015,32.60259,-117.0647
+873594,SF Supermarket,Super Store,0,public,6935 Linda Vista Rd,San Diego,92111,12/1/2008,32.78481,-117.171
+412256,SIN LEE FOOD,Super Store,0,public,4665 El Cajon Blvd,San Diego,92115,7/26/2004,32.75574,-117.0942
+621937,"Skyline Market, Inc.",Medium Grocery Store,1,public,1505 Skyline Dr,Lemon Grove,91945,8/6/2002,32.72018,-117.0255
+505308,SMART & FINAL 463,Super Store,0,public,3141 Main St,Chula Vista,91911,3/28/1994,32.59474,-117.0659
+363899,SMART & FINAL 355,Super Store,0,public,6235 El Cajon Blvd,San Diego,92115,11/1/1996,32.76319,-117.0641
+226278,SMART & FINAL 368,Super Store,0,public,5195 Clairemont Mesa Blvd,San Diego,92117,11/1/1996,32.8335,-117.1796
+520674,SMART & FINAL 398,Super Store,0,public,1090 Fletcher Pkwy,El Cajon,92020,11/1/1996,32.80781,-116.9741
+614830,SMART & FINAL 378,Super Store,0,public,720 15th St,San Diego,92101,11/1/1996,32.71291,-117.1504
+607261,SMART & FINAL 347,Super Store,0,public,1220 Plaza Blvd,National City,91950,11/1/1996,32.67702,-117.0932
+285364,SMART & FINAL 360,Super Store,0,public,395 N Escondido Blvd,Escondido,92025,11/1/1996,33.12235,-117.0877
+340509,SMART & FINAL 488,Super Store,0,public,770 W San Marcos Blvd,San Marcos,92069,7/3/2002,33.13778,-117.177
+886159,Smart & Final 426,Super Store,0,public,1737 Oceanside Blvd,Oceanside,92054,3/10/2009,33.18955,-117.3601
+888925,Smart & Final 427,Super Store,0,public,479 Encinitas Blvd,Encinitas,92024,3/27/2009,33.04694,-117.2822
+1142195,Smart & Final 581,Super Store,0,public,12339 Poway Rd,Poway,92064,4/7/2014,32.95171,-117.0637
+1147318,Smart & Final 599,Super Store,0,public,1845 W Vista Way,Vista,92083,5/1/2014,33.18811,-117.2806
+1188641,Smart & Final 725,Super Store,0,public,933 Sweetwater Rd,Spring Valley,91977,2/25/2015,32.71256,-117.0127
+1231990,Smart & Final 928,Super Store,0,public,955 Carlsbad Village Dr,Carlsbad,92008,1/6/2016,33.16222,-117.3439
+1233703,Smart & Final 935,Super Store,0,public,150 B Ave,Coronado,92118,1/21/2016,32.69687,-117.1706
+1236388,Smart & Final 936,Super Store,0,public,360 E H St,Chula Vista,91910,2/9/2016,32.64065,-117.0494
+1238185,Smart & Final 940,Super Store,0,public,2235 University Ave,San Diego,92104,2/23/2016,32.74841,-117.1406
+1238187,Smart & Final 933,Super Store,0,public,10633 Tierrasanta Blvd,San Diego,92124,2/23/2016,32.82287,-117.1006
+1238194,Smart & Final 934,Super Store,0,public,3681 Avocado Blvd,La Mesa,91941,2/23/2016,32.74662,-116.9628
+1240512,Smart & Final 929,Super Store,0,public,9870 N Magnolia Ave,Santee,92071,3/11/2016,32.8563,-116.9712
+1242600,Smart & Final 930,Super Store,0,public,13439 Camino Canada,El Cajon,92021,3/30/2016,32.82492,-116.9024
+1242605,Smart & Final 932,Super Store,0,public,10740 Westview Pkwy,San Diego,92126,3/30/2016,32.91627,-117.1205
+1242607,Smart & Final 931,Super Store,0,public,2800 Fletcher Pkwy,El Cajon,92020,3/30/2016,32.79983,-117.0023
+1256988,Smart & Final 742,Super Store,0,public,40 N 4th Ave,Chula Vista,91910,8/15/2016,32.65144,-117.0899
+1675762,Smart & Final Stores LLC 833,Super Store,0,public,3705 Rosecrans St,San Diego,92110,11/25/2025,32.75118,-117.2033
+1123892,Southbay Nutrition,Medium Grocery Store,1,public,2949 Beyer Blvd,San Diego,92154,12/5/2013,32.57479,-117.0679
+1576685,Spring Market And Bakery,Medium Grocery Store,1,public,725 S Mollison Ave,El Cajon,92020,4/12/2024,32.78701,-116.9507
+746138,Sprouts Farmers Market 202,Supermarket,0,public,152 N 2nd St,El Cajon,92021,3/8/2005,32.79557,-116.9358
+813770,Sprouts Farmers Market 203,Supermarket,0,public,149 S Las Posas Rd,San Marcos,92078,2/9/2007,33.14278,-117.1916
+941317,Sprouts Farmers Market 213,Supermarket,0,public,11710 Carmel Mountain Rd,San Diego,92128,3/10/2010,32.98121,-117.0803
+998170,Sprouts Farmers Market 253,Supermarket,0,public,510 W 13th Ave,Escondido,92025,3/31/2011,33.10775,-117.0801
+998146,Sprouts Farmers Market 234,Supermarket,0,public,4439 Genesee Ave,San Diego,92117,3/31/2011,32.82448,-117.184
+998135,Sprouts Farmers Market 224,Supermarket,0,public,1327 Encinitas Blvd,Encinitas,92024,3/31/2011,33.04593,-117.2605
+998139,Sprouts Farmers Market 227,Supermarket,0,public,1260 Garnet Ave,San Diego,92109,3/31/2011,32.79841,-117.2471
+998140,Sprouts Farmers Market 228,Supermarket,0,public,3315 Rosecrans St,San Diego,92110,3/31/2011,32.74819,-117.2073
+998144,Sprouts Farmers Market 232,Supermarket,0,public,3358 Governor Dr,San Diego,92122,3/31/2011,32.85202,-117.2144
+998165,Sprouts Farmers Market 250,Supermarket,0,public,471 College Blvd,Oceanside,92057,3/31/2011,33.24467,-117.2916
+998137,Sprouts Farmers Market 226,Supermarket,0,public,4175 Park Blvd,San Diego,92103,3/31/2011,32.75373,-117.1462
+998162,Sprouts Farmers Market 247,Supermarket,0,public,3243 Camino de Los Coches,Carlsbad,92009,3/31/2011,33.0761,-117.2387
+998136,Sprouts Farmers Market 225,Supermarket,0,public,4630 Palm Ave,La Mesa,91941,3/31/2011,32.76294,-117.0179
+998151,Sprouts Farmers Market 239,Supermarket,0,public,2618 El Camino Real,Carlsbad,92008,3/31/2011,33.1758,-117.3257
+998143,Sprouts Farmers Market 231,Supermarket,0,public,659 Lomas Santa Fe Dr,Solana Beach,92075,3/31/2011,32.99596,-117.2598
+998145,Sprouts Farmers Market 233,Supermarket,0,public,3205 Lemon Grove Ave,Lemon Grove,91945,3/31/2011,32.74058,-117.0306
+998141,Sprouts Farmers Market 229,Supermarket,0,public,13536 Poway Rd,Poway,92064,3/31/2011,32.95651,-117.0375
+998164,Sprouts Farmers Market 249,Supermarket,0,public,15727 Bernardo Heights Pkwy,San Diego,92128,3/31/2011,33.00361,-117.0585
+998171,Sprouts Farmers Market 254,Supermarket,0,public,9361 Mission Gorge Rd,Santee,92071,3/31/2011,32.83858,-116.9934
+1255466,Sprouts Farmers Market 409,Supermarket,0,public,16415 Paseo Del Sur,San Diego,92127,7/25/2016,33.02084,-117.1238
+1300374,Sprouts Farmers Market 417,Supermarket,0,public,3015 Clairemont Dr,San Diego,92117,10/11/2017,32.79501,-117.1936
+1319949,Sprouts Farmers Market 430,Supermarket,0,public,8142 Mira Mesa Blvd,San Diego,92126,4/16/2018,32.91273,-117.1482
+1350234,Sprouts Farmers Market 416,Supermarket,0,public,2634 Gateway Rd,Carlsbad,92009,1/28/2019,33.12789,-117.255
+1378740,Sprouts Farmers Market 435,Supermarket,0,public,1400 E Vista Way,Vista,92084,9/8/2019,33.21958,-117.2262
+1624342,Sprouts Farmers Market 497,Supermarket,0,public,878 Eastlake Pkwy,Chula Vista,91914,11/13/2024,32.65145,-116.9705
+1624341,Sprouts Farmers Market 496,Supermarket,0,public,690 3rd Ave,Chula Vista,91910,11/13/2024,32.62766,-117.0751
+636502,Stage Stop Liquor,Medium Grocery Store,1,public,17128 Highway 76,Pauma Valley,92061,2/20/2024,33.28872,-116.9576
+614736,Stater Bros. Markets 156,Supermarket,0,public,780 Sycamore Ave,Vista,92083,1/25/1988,33.16236,-117.2187
+572183,STATER BROS. MARKETS 167,Supermarket,0,public,9909 Carmel Mountain Rd,San Diego,92129,6/7/1991,32.96043,-117.1142
+614800,STATER BROS. MARKETS 152,Supermarket,0,public,1330 E Mission Rd,San Marcos,92069,6/7/1991,33.13691,-117.1296
+321116,Stater Bros. Markets 162,Supermarket,0,public,13589 Poway Rd,Poway,92064,10/27/1993,32.95631,-117.0388
+572920,Stater Bros. Markets 157,Supermarket,0,public,1451 N Santa Fe Ave,Vista,92084,4/27/1994,33.22015,-117.2449
+342184,Stater Bros. Markets 163,Supermarket,0,public,1674 Main St,Ramona,92065,8/1/1994,33.03513,-116.8792
+446358,STATER BROS. MARKETS 150,Supermarket,0,public,3770 Mission Ave,Oceanside,92054,9/30/1994,33.19752,-117.3768
+706301,Stater Bros. Markets 158,Supermarket,0,public,1048 N El Camino Real,Encinitas,92024,10/23/1996,33.06708,-117.2661
+875333,Stater Bros. Markets 186,Supermarket,0,public,2687 Gateway Rd,Carlsbad,92009,1/8/2009,33.12651,-117.2516
+1510611,Street Corner sc170,Medium Grocery Store,1,public,3789 Miramar St,La Jolla,92037,8/18/2022,32.87506,-117.2254
+523482,STUMP'S MARKET #3,Super Store,0,public,3770 Voltaire St,San Diego,92107,11/28/1988,32.74123,-117.2291
+740234,SUPER MERCADO MURPHY'S,Supermarket,0,public,4580 University Ave,San Diego,92105,5/25/2005,32.74962,-117.0958
+1288695,Talia Properties Inc,Medium Grocery Store,1,public,2810 Thunder Dr,Oceanside,92056,10/2/2017,33.19547,-117.2881
+1302606,Target 2871,Super Store,0,public,443 College Blvd,Oceanside,92057,10/28/2017,33.24836,-117.2933
+763633,Target Store T-1040,Super Store,0,public,1751 University Dr,Vista,92083,8/17/2005,33.17039,-117.215
+763632,Target Store T-1140,Super Store,0,public,2911 Jamacha Rd,El Cajon,92019,8/17/2005,32.73993,-116.9405
+805007,Target Store T-0997,Super Store,0,public,5500 Grossmont Ctr Dr,La Mesa,91942,10/26/2006,32.77996,-117.0098
+806772,Target Store T-0296,Super Store,0,public,14823 Pomerado Rd,Poway,92064,11/15/2006,32.98061,-117.0608
+806884,Target Store T-0203,Super Store,0,public,1240 Broadway,Chula Vista,91911,11/15/2006,32.60496,-117.0794
+806765,Target Store T-0274,Super Store,0,public,1280 Auto Park Way,Escondido,92029,11/15/2006,33.11243,-117.1003
+811081,Target Store T-1485,Super Store,0,public,9846 Mission Gorge Rd,Santee,92071,1/9/2007,32.84239,-116.9825
+822495,Target Store T-0303,Super Store,0,public,2255 S El Camino Real,Oceanside,92054,5/22/2007,33.18499,-117.328
+826704,Target Store T-0305,Super Store,0,public,8251 Mira Mesa Blvd,San Diego,92126,7/11/2007,32.91259,-117.1459
+829298,Target Store T-0304,Super Store,0,public,250 Broadway,El Cajon,92021,8/8/2007,32.80974,-116.9594
+857896,Target Store T-2232,Super Store,0,public,3060 Plaza Bonita Rd,National City,91950,6/24/2008,32.65439,-117.0672
+866455,Target Store T-2465,Super Store,0,public,5680 Balboa Ave,San Diego,92111,9/19/2008,32.82224,-117.1787
+897829,Target Store T-1815,Super Store,0,public,910 Eastlake Pkwy,Chula Vista,91914,5/18/2009,32.65181,-116.9672
+897827,Target Store T-1410,Super Store,0,public,1288 Camino del Rio N,San Diego,92108,5/18/2009,32.76797,-117.1505
+897833,Target Store T-1846,Super Store,0,public,3424 College Ave,San Diego,92115,5/18/2009,32.74337,-117.0524
+899504,Target Store T-0201,Super Store,0,public,3245 Sports Arena Blvd,San Diego,92110,5/28/2009,32.75162,-117.2114
+900198,Target Store T-0205,Super Store,0,public,8001 Othello Ave,San Diego,92111,6/2/2009,32.81717,-117.15
+902131,Target Store T-1029,Super Store,0,public,1010 N El Camino Real,Encinitas,92024,6/11/2009,33.06259,-117.2651
+904232,Target Store T-2165,Super Store,0,public,3150 Business Park Dr,Vista,92081,6/23/2009,33.13616,-117.2289
+1074854,Target Store T-2802,Super Store,0,public,280 E Via Rancho Pkwy,Escondido,92025,9/17/2012,33.06838,-117.0657
+1215255,Target Store 2855,Super Store,0,public,17170 Camino Del Sur,San Diego,92127,9/14/2015,33.02068,-117.1227
+1215257,Target Store 3205,Super Store,0,public,3030 Grape St,San Diego,92102,9/14/2015,32.72656,-117.1293
+1353496,Target Store T-3302,Super Store,0,public,3029 University Ave,San Diego,92104,2/12/2019,32.74846,-117.1289
+1368800,Target Store T3303,Super Store,0,public,4864 Newport Ave,San Diego,92107,6/20/2019,32.74545,-117.2487
+1381644,Target Store T3319,Super Store,0,public,935 Sweetwater Rd,Spring Valley,91977,10/8/2019,32.71362,-117.011
+1424160,Target Store T3369,Super Store,0,public,9500 Gilman Dr,La Jolla,92093,9/25/2020,32.87693,-117.2365
+1371846,Tecate Supermarket,Large Grocery Store,0,public,405 Tecate Rd,Tecate,91980,7/30/2019,32.5769,-116.6275
+480201,The Butcher Block Meats,Super Store,0,public,2670 National Ave,San Diego,92113,6/10/1998,32.69595,-117.1365
+958002,The Center Market,Large Grocery Store,0,public,590 Palm Cayon Drive,Borrego Springs,92004,6/29/2010,33.25656,-116.38
+1368682,Tortilleria Leon,Large Grocery Store,0,public,1591 E Vista Way,Vista,92084,7/16/2019,33.22278,-117.2261
+516562,Tortilleria Salsa Market,Large Grocery Store,0,public,480 W Chase Ave,El Cajon,92020,3/6/2002,32.78074,-116.9669
+455205,Trader Joe's 24,Supermarket,0,public,5495 Grossmont Center Dr,La Mesa,91942,3/1/2001,32.77857,-117.0068
+273415,Trader Joe's 21,Supermarket,0,public,1640 Garnet Ave,San Diego,92109,3/1/2001,32.79988,-117.2405
+638655,Trader Joe's 23,Supermarket,0,public,11955 Carmel Mountain Rd,San Diego,92128,3/1/2001,32.98243,-117.0764
+261132,Trader Joe's 26,Supermarket,0,public,1090 University Ave # G100-107,San Diego,92103,3/1/2001,32.74987,-117.1538
+486529,Trader Joe's 25,Supermarket,0,public,115 N El Camino Real,Encinitas,92024,3/1/2001,33.04775,-117.2595
+634336,Trader Joe's 20,Supermarket,0,public,8657 Villa la Jolla Dr Ste 210,La Jolla,92037,3/1/2001,32.86663,-117.2333
+425554,Trader Joe's 105,Supermarket,0,public,1885 S Centre City Pkwy,Escondido,92025,3/1/2001,33.10017,-117.0749
+525184,Trader Joe's 22,Supermarket,0,public,2570 Vista Way,Oceanside,92054,3/1/2001,33.1833,-117.332
+801237,Trader Joe's 188,Supermarket,0,public,2401 Truxtun Rd,San Diego,92106,9/14/2006,32.73631,-117.2173
+817723,Trader Joe's 0120,Supermarket,0,public,878 Eastlake Pkwy,Chula Vista,91914,3/28/2007,32.65214,-116.9677
+882311,Trader Joe's 220,Supermarket,0,public,2629 Gateway Rd,Carlsbad,92009,2/4/2009,33.12666,-117.2547
+890411,Trader Joe's 221,Supermarket,0,public,9850 Hibert St,San Diego,92131,4/1/2009,32.9143,-117.1152
+1086342,Trader Joe's 222,Supermarket,0,public,1072 Camino del Rio N,San Diego,92108,12/27/2012,32.76567,-117.155
+1189235,Trader Joe's 223,Supermarket,0,public,13480 Highlands Pl,San Diego,92130,3/13/2015,32.96112,-117.1904
+1283512,Trader Joe's 224,Supermarket,0,public,5140 College Ave,San Diego,92115,5/5/2017,32.77189,-117.07
+1619682,TRADER JOE'S POWAY 265,Supermarket,0,public,13644 Poway Road.,Poway,92064,10/10/2024,32.95778,-117.0355
+1606231,TRADER JOE'S SANTEE 260,Supermarket,0,public,9680 Mission Gorge Rd,Santee,92071,7/3/2024,32.83979,-116.9862
+1619695,TRADER JOE'S VISTA 259,Supermarket,0,public,1861 University Drive,Vista,92083,10/10/2024,33.17013,-117.2184
+423151,Tropicana Ranch Market,Medium Grocery Store,1,public,829 N Santa Fe Ave,Vista,92084,1/26/2007,33.21096,-117.2448
+1241926,Umi Market,Medium Grocery Store,1,public,6197 University Ave,San Diego,92115,7/14/2022,32.75307,-117.0623
+1632560,Uncle Anthony's,Medium Grocery Store,1,public,700 N Coast Hwy,Oceanside,92054,3/26/2025,33.20053,-117.3831
+1269559,University Halal Market,Medium Grocery Store,1,public,6172 University Ave,San Diego,92115,2/27/2017,32.75343,-117.0627
+855744,Vallarta Supermarket 30,Super Store,0,public,1315 E Valley Pkwy,Escondido,92027,6/10/2008,33.13137,-117.065
+1546675,Vallarta Supermarkets 36 36,Super Store,0,public,901 Euclid Ave,National City,91950,6/1/2023,32.68117,-117.0801
+1573835,Valley Center Market,Large Grocery Store,0,public,27537 Valley Center Rd,Valley Center,92082,12/29/2023,33.21049,-117.0331
+1366779,Valley Farm Market,Super Store,0,public,9040 Campo Rd,Spring Valley,91977,6/18/2019,32.75154,-117.0019
+937847,Valley Foods,Super Store,0,public,1275 E Main St,El Cajon,92021,2/11/2010,32.79482,-116.9382
+798874,Valleymax Supermarket,Super Store,0,public,2040 E Valley Pkwy,Escondido,92027,10/10/2006,33.13802,-117.0508
+540003,Vien Dong IV Supermarket,Super Store,0,public,5382 University Ave,San Diego,92105,2/9/1985,32.74936,-117.0801
+1157093,Vine Ripe Market,Super Store,0,public,8191 Fletcher Pkwy,La Mesa,91942,8/7/2014,32.77626,-117.0198
+1647069,Vine Ripe Market,Supermarket,0,public,678 Jamacha Rd,El Cajon,92019,4/21/2025,32.78808,-116.929
+1465703,Vinh Hung Supermarket,Super Store,0,public,10550 Camino Ruiz,San Diego,92126,8/19/2021,32.90933,-117.1457
+882370,Viva Market,Supermarket,0,public,2031 Mission Ave,Oceanside,92058,3/10/2009,33.20478,-117.3635
+238049,VIVA MARKET #2,Large Grocery Store,0,public,1632 E Valley Pkwy,Escondido,92027,8/19/2003,33.13499,-117.0589
+641199,Von's 3327,Supermarket,0,public,5630 Lake Murray Blvd,La Mesa,91942,2/22/2016,32.78119,-117.0325
+513252,VONS 2134,Supermarket,0,public,10460 Clairemont Mesa Blvd,San Diego,92124,1/1/1930,32.83041,-117.1043
+402795,VONS 2079,Supermarket,0,public,11986 Bernardo Plaza Dr,San Diego,92128,1/1/1930,33.02017,-117.074
+281706,VONS 2116,Supermarket,0,public,1702 Garnet Ave,San Diego,92109,1/1/1930,32.80201,-117.2388
+696863,VONS 2130,Supermarket,0,public,4404 Bonita Rd,Bonita,91902,1/1/1930,32.66072,-117.0328
+377179,VONS 2136,Supermarket,0,public,8310 Mira Mesa Blvd,San Diego,92126,1/1/1930,32.91525,-117.1449
+679549,VONS 2142,Supermarket,0,public,2560 El Camino Real,Carlsbad,92008,1/1/1930,33.17929,-117.3249
+648952,VONS 2156,Supermarket,0,public,2345 E Valley Pkwy,Escondido,92027,1/1/1930,33.14048,-117.0453
+468054,VONS 2040,Supermarket,0,public,5555 Balboa Ave,San Diego,92111,1/1/1930,32.81833,-117.179
+551598,VONS 4018,Supermarket,0,public,10016 Scripps Ranch Blvd,San Diego,92131,5/2/1983,32.90307,-117.1004
+227204,VONS 2049,Supermarket,0,public,330 W El Norte Pkwy,Escondido,92026,12/5/1984,33.14281,-117.0954
+727303,VONS 2081,Supermarket,0,public,13255 Black Mountain Rd,San Diego,92129,6/11/1986,32.95873,-117.1267
+636484,VONS 2012,Supermarket,0,public,7788 Regents Rd,San Diego,92122,9/24/1986,32.8625,-117.2229
+655181,VONS 2053,Supermarket,0,public,3645 Midway Dr,San Diego,92110,6/1/1988,32.75278,-117.2162
+639066,VONS 2359,Supermarket,0,public,6555 Mission Gorge Rd,San Diego,92120,10/25/1988,32.79249,-117.0975
+475002,VONS 2355,Supermarket,0,public,4145 30th St,San Diego,92104,10/25/1988,32.75308,-117.1295
+400125,VONS 2370,Supermarket,0,public,3993 Governor Dr,San Diego,92122,10/25/1988,32.85458,-117.2032
+390263,VONS 2352,Supermarket,0,public,6155 El Cajon Blvd,San Diego,92115,10/25/1988,32.76173,-117.0663
+677438,VONS 2364,Supermarket,0,public,868 Orange Ave,Coronado,92118,10/25/1988,32.68774,-117.1789
+679119,VONS 2358,Supermarket,0,public,3610 Adams Ave,San Diego,92116,10/25/1988,32.76333,-117.115
+565099,VONS 2338,Supermarket,0,public,665 Saturn Blvd,San Diego,92154,10/25/1988,32.58475,-117.0901
+445393,VONS 2323,Supermarket,0,public,7544 Girard Ave,La Jolla,92037,10/25/1988,32.84108,-117.2727
+318683,VONS 2859,Supermarket,0,public,453 Santa Fe Dr,Encinitas,92024,12/14/1988,33.03482,-117.2825
+602426,VONS 2344,Supermarket,0,public,351 W Felicita Ave,Escondido,92025,12/14/1988,33.10403,-117.0743
+664718,VONS 2345,Supermarket,0,public,1000 W El Norte Pkwy,Escondido,92026,12/14/1988,33.14717,-117.107
+239616,VONS 2348,Supermarket,0,public,2606 Del Mar Heights Rd,Del Mar,92014,12/14/1988,32.95144,-117.2465
+493475,VONS 2343,Supermarket,0,public,985 Tamarack Ave,Carlsbad,92008,12/14/1988,33.15318,-117.3341
+547700,VONS  3044,Supermarket,0,public,1201 Avocado Ave,El Cajon,92020,12/7/1989,32.77913,-116.958
+412475,VONS 2093,Supermarket,0,public,8011 University Ave,La Mesa,91942,12/7/1989,32.76577,-117.0251
+528781,VONS 2120,Supermarket,0,public,4725 Clairemont Dr,San Diego,92117,12/31/1991,32.83018,-117.205
+512207,VONS 2144,Supermarket,0,public,262 N El Camino Real,Encinitas,92024,6/28/1995,33.05204,-117.2611
+523919,VONS 2115,Supermarket,0,public,620 Dennery Rd,San Diego,92154,8/23/1995,32.58303,-117.0347
+617675,VONS 2360,Supermarket,0,public,845 College Blvd,Oceanside,92057,8/23/1995,33.23829,-117.2922
+330746,VONS 2118,Supermarket,0,public,3550 Murphy Canyon Rd,San Diego,92123,8/23/1995,32.80809,-117.1153
+380619,VONS 2071,Supermarket,0,public,2250 Otay Lakes Rd,Chula Vista,91915,2/28/1996,32.64742,-116.9672
+519265,VONS 2065,Supermarket,0,public,6951 El Camino Real,Carlsbad,92009,11/20/1996,33.10342,-117.2686
+477249,VONS 2327,Supermarket,0,public,931 Lomas Santa Fe Dr,Solana Beach,92075,12/10/1997,32.99564,-117.2542
+594412,VONS 2107,Supermarket,0,public,10675 Scripps Poway Pkwy,San Diego,92131,4/10/1998,32.93675,-117.0972
+622106,VONS  1897,Supermarket,0,public,9643 Mission Gorge Rd,Santee,92071,10/25/2001,32.83728,-116.987
+759624,Vons 1797,Supermarket,0,public,4627 Carmel Mountain Rd,San Diego,92130,7/12/2005,32.92137,-117.2154
+834156,Vons 2735,Supermarket,0,public,2495 Truxtun Rd,San Diego,92106,10/1/2007,32.7372,-117.2164
+863186,Vons 2826,Supermarket,0,public,1745 Eastlake Pkwy,Chula Vista,91915,8/15/2008,32.61924,-116.9618
+1011278,Vons 2116,Supermarket,0,public,1680 Garnet Ave,San Diego,92109,6/16/2011,32.80018,-117.2392
+1045572,Vons 2784,Supermarket,0,public,515 W Washington St,San Diego,92103,2/15/2012,32.74941,-117.1681
+1172369,Vons 2724,Supermarket,0,public,3439 Via Montebello,Carlsbad,92009,11/3/2014,33.0818,-117.232
+1264349,Vons 3323,Supermarket,0,public,7895 Highland Village Pl,San Diego,92129,10/20/2016,32.96218,-117.1539
+491172,Walmart 1917,Super Store,0,public,170 Town Center Pkwy,Santee,92071,11/16/2000,32.84224,-116.9903
+280002,Walmart 2177,Super Store,0,public,3382 Murphy Canyon Rd,San Diego,92123,9/5/2001,32.80524,-117.1164
+283754,Walmart 2253,Super Store,0,public,13487 Camino Canada,El Cajon,92021,9/6/2001,32.82352,-116.9019
+333192,Walmart 2291,Super Store,0,public,75 N Broadway,Chula Vista,91910,9/24/2001,32.65127,-117.0938
+562173,Walmart 2494,Super Store,0,public,2100 Vista Way,Oceanside,92054,9/24/2001,33.1813,-117.3473
+394144,Walmart 2479,Super Store,0,public,3412 College Ave,San Diego,92115,9/24/2001,32.74158,-117.0536
+582380,Walmart 2245,Super Store,0,public,705 College Blvd,Oceanside,92057,9/26/2001,33.24109,-117.291
+370986,Walmart 2094,Super Store,0,public,1800 University Dr,Vista,92083,10/4/2001,33.17261,-117.2167
+606809,Walmart 2150,Super Store,0,public,710 Dennery Rd,San Diego,92154,10/5/2001,32.58147,-117.0355
+552127,Walmart 5023,Super Store,0,public,1200 Highland Ave,National City,91950,8/11/2003,32.67486,-117.0994
+364638,Walmart 3494,Super Store,0,public,732 Center Dr,San Marcos,92069,1/12/2004,33.13568,-117.1234
+629704,Walmart 5140,Super Store,0,public,5500 Grossmont Center Dr,La Mesa,91942,3/25/2004,32.77814,-117.0106
+243791,Walmart 5075,Super Store,0,public,3405 Marron Rd,Oceanside,92056,3/25/2004,33.17706,-117.2977
+571280,Walmart 5338,Super Store,0,public,4840 Shawline St,San Diego,92111,4/28/2004,32.82957,-117.1649
+544787,Walmart 3516,Super Store,0,public,1360 Eastlake Pkwy,Chula Vista,91915,4/28/2004,32.63106,-116.9681
+767335,Walmart 5305,Super Store,0,public,1150 Broadway,Chula Vista,91911,9/24/2005,32.60682,-117.083
+1057322,Walmart 5886,Super Store,0,public,1550 Leucadia Blvd,Encinitas,92024,5/1/2012,33.06926,-117.2664
+1072358,Walmart 5684,Super Store,0,public,8810 Grossmont Blvd,La Mesa,91942,8/23/2012,32.77392,-117.0076
+1072360,Walmart 5938,Super Store,0,public,575 Saturn Blvd,San Diego,92154,8/23/2012,32.58697,-117.0893
+1112064,Walmart 5996,Super Store,0,public,1330 E Grand Ave,Escondido,92027,7/25/2013,33.12941,-117.0623
+1282745,Walmart 3947,Super Store,0,public,875 E H St,Chula Vista,91910,4/12/2017,32.63782,-117.0249
+1126764,Walmart Neighborhood Market 5637,Super Store,0,public,1046 Mission Ave,Oceanside,92054,12/2/2013,33.19877,-117.3749
+1126766,Walmart Neighborhood Market 3084,Super Store,0,public,1266 E Valley Pkwy,Escondido,92027,12/2/2013,33.13107,-117.066
+1131105,Walmart Neighborhood Market 4169,Super Store,0,public,300 N 2nd St,El Cajon,92021,1/13/2014,32.79851,-116.9358
+343689,Walmart SuperCenter 1700,Super Store,0,public,13425 Community Rd,Poway,92064,7/24/2001,32.9591,-117.0377
+235557,Whole Foods Market 10072,Super Store,0,public,711 University Ave,San Diego,92103,10/19/2001,32.74835,-117.1582
+564277,Whole Foods Market 10066,Super Store,0,public,8825 Villa la Jolla Dr,La Jolla,92037,12/6/2001,32.8682,-117.2335
+1089647,Whole Foods Market 10434,Super Store,0,public,2600 Via de la Valle,Del Mar,92014,1/25/2013,32.98056,-117.2507
+1217328,WinCo Foods 134,Supermarket,0,public,555 Grand Ave,San Marcos,92078,9/29/2015,33.13479,-117.1781
+1345486,WinCo Foods 145,Supermarket,0,public,2245 S El Camino Real,Oceanside,92054,11/6/2018,33.18598,-117.3283
+374239,Windmill Farms,Large Grocery Store,0,public,6386 Del Cerro Blvd,San Diego,92120,1/15/2003,32.78311,-117.0599
+1453178,Winter Gardens Market,Medium Grocery Store,1,public,8047 Winter Gardens Blvd,El Cajon,92021,7/8/2021,32.82374,-116.9329
+1387890,World Foods Supermarket,Super Store,0,public,5245 El Cajon Blvd,San Diego,92115,12/17/2019,32.75729,-117.083
+1415542,Zion Market,Super Store,0,public,7655 Clairemont Mesa Blvd,San Diego,92111,9/3/2020,32.8314,-117.1551
