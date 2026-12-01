@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------
+# SD-Car-Free-Food-Access
+# ---------------------------------------------------------------
+
+# --- Data ------------------------------------------------------
+# Raw downloads stay out of the repo: they're large (state block
+# shapefile, OSM extract) and each source is re-downloadable.
+# data/README.md lists every source, vintage and download date.
+data/raw/*
+!data/raw/.gitkeep
+
+# Cleaned tables are small and reproducible, so they're committed.
+# Uncomment to keep them out as well.
+# data/clean/*
+# !data/clean/.gitkeep
+
+# --- GIS -------------------------------------------------------
+# GeoPackages can pass GitHub's 100 MB file limit (walking network,
+# blocks). The notebooks and QGIS project rebuild them.
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+
+# Shapefiles and other bulky GIS formats
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.shp.xml
+*.osm
+*.osm.pbf
+*.tif
+*.tiff
+
+# QGIS backups, lock files and auxiliary storage
+*.qgs~
+*.qgz~
+*.qgd
+*.qgs.bak
+*.qgz.bak
+*.lock
+
+# --- Paper -----------------------------------------------------
+# Drafts stay private until grading is finished (anonymous grading).
+# Remove this line to publish the final paper.
+paper/
+
+# --- Python / Jupyter ------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# --- Office temp files -----------------------------------------
+~$*
+*.tmp
+
+# --- OS and sync clutter ---------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.gdoc
+*.gsheet
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# --- Editors ---------------------------------------------------
+.vscode/
+.idea/
