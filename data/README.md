@@ -20,7 +20,7 @@ Raw files are never edited: every change happens in a notebook that writes to `c
 | Existing land use | SANDAG, Land Use 2025 | 2025 | Dec 1, 2026 | Placing housing units |
 | SNAP-authorized retailers | USDA Food and Nutrition Service, Historical SNAP Retailer Locator data | Current as of Dec 31, 2025 | Nov 26, 2026 | Grocers |
 | Transit schedules (GTFS) | MTS; NCTD | MTS feed generated Nov 10, 2026 (service Sep 6, 2026–Jan 30, 2027); NCTD version 20260926 (service Sep 26, 2026–Jan 31, 2027) | Dec 1, 2026 | Frequent stops |
-| Streets, sidewalks, paths | OpenStreetMap contributors, via Geofabrik Southern California extract (`socal-261130-free.gpkg.zip`); Open Database License 1.0 | OSM data as of 2026-11-30T21:26:17Z | Dec 1, 2026 | Walking network; freeways |
+| Streets, sidewalks, paths, freeways | OpenStreetMap contributors, via Geofabrik Southern California extract (`socal-261130-free.gpkg.zip`); Open Database License 1.0 | OSM data as of 2026-11-30T21:26:17Z | Dec 1, 2026 | Walking network; freeways |
 
 Service days analyzed: Wednesday Sep 16, 2026 (MTS) and Wednesday Oct 7, 2026 (NCTD), the first ordinary Wednesday in each feed. A December Wednesday gives identical results.
 
