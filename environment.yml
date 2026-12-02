@@ -1,0 +1,12 @@
+name: sd-carfree-food
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.0
+  - geopandas>=1.0
+  - pyogrio
+  - shapely>=2.0
+  - matplotlib
+  - jupyterlab
+  - ipykernel
